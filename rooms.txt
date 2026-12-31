@@ -1,0 +1,11 @@
+
+101 "Standard" 1000 0
+102 "Standard" 1000 0
+103 "Standard" 1000 0
+104 "Deluxe" 1800 0
+105 "Deluxe" 1800 0
+106 "Deluxe" 1800 0
+107 "Suite" 3000 0
+108 "Suite" 3000 0
+109 "Suite" 3000 0
+110 "Suite" 3000 0
